@@ -1,0 +1,8 @@
+staff,#hash#402054200,0
+customer,password,1
+Vishal,Vishal@2006,0
+Melvin,Melvin@007,1
+vishal,#hash#194116516,0
+anand,22222,1
+testuser,#hash#1508020120,1
+shankar,12344,0
